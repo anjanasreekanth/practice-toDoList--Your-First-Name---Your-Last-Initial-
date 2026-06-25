@@ -1,0 +1,68 @@
+
+body {
+    margin: 0; 
+    font-family: sans-serif; /* Sets a clean font */
+    background-color: #f4f4f9; 
+}
+
+.app-container {
+    /* Use Flexbox to ensure the child components stack vertically */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centers items horizontally */
+    padding: 20px; /* Adds space around the edges */
+    max-width: 800px; /* Keeps the content from stretching too wide */
+    margin: 0 auto; /* Centers the entire container on the page */
+}
+
+.header {
+    background-color: #8dafd3; 
+    color: white;
+    padding: 20px;
+    width: 100%; 
+    text-align: center; 
+}
+
+.main-title {
+    margin: 0; 
+    font-size: 2.5em;
+    font-style: italic;
+    
+}
+
+/* Target the main <ul> element */
+.todo-list-container {
+    width: 100%;
+    max-width: 500px; 
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); 
+    border-radius: 8px; 
+}
+
+/* Reset default list styling */
+.todo-list-container ul {
+    list-style-type:"- "; 
+    padding: 0; 
+    margin: 0;
+}
+
+/* Style the list items */
+.todo-list-container li {
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    font-family: cursive;
+    font-style: italic;
+    
+    /* Add a hover effect */
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.todo-list-container li:last-child {
+    border-bottom: none; 
+}
+
+.todo-list-container li:hover {
+    background-color: #e9ecef; 
+}
